@@ -1,0 +1,100 @@
+/* App.css */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+  width: 500px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.container h1{
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input{
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  outline: none;
+}
+
+.form button{
+  padding: 10px 15px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.form button:hover{
+  opacity: 0.8;
+}
+
+.todos{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.todo{
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.todo h2{
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.btns{
+  display: flex;
+  gap: 10px;
+}
+
+.btns button{
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.btns button:first-child{
+  background-color: #007bff;
+}
+
+.btns button:last-child{
+  background-color: #dc3545;
+}
+
+.btns button:hover{
+  opacity: 0.8;
+}
